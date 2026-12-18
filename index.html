@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+
+
+
+<body class="bg-[rgb(231,234,238)] min-h-screen flex items-center justify-center p-4">
+
+   
+    <div class="w-full max-w-140 bg-[rgb(153,185,215)] rounded-xl shadow-lg p-6">
+
+        
+        <div class="text-center mb-6">
+            <h1 class="text-xl font-bold text-gray-800">
+                Student Management System
+            </h1>
+            
+        </div>
+
+       
+        <form id="studentForm" class="grid grid-cols-2 gap-4 mb-6">
+
+            <div>
+                <label for="name" class="block text-xs font-medium text-gray-600 mb-1.5">
+                    Full Name
+                </label>
+                <input type="text" id="name" required
+                    placeholder="Enter name"
+                    class="w-full h-10 px-3 text-sm bg-gray-50 border border-gray-200 rounded-md focus:bg-white focus:border-blue-500 outline-none">
+            </div>
+
+            <div>
+                <label for="roll.no" class="block text-xs font-medium text-gray-600 mb-1.5">
+                    Roll Number
+                </label>
+                <input type="text" id="roll.no" required
+                    placeholder="Enter roll number"
+                    class="w-full h-10 px-3 text-sm bg-gray-50 border border-gray-200 rounded-md focus:bg-white focus:border-blue-500 outline-none">
+            </div>
+
+            <div>
+                <label for="email" class="block text-xs font-medium text-gray-600 mb-1.5">
+                    Email Address
+                </label>
+                <input type="email" id="email" required
+                    placeholder="Enter email"
+                    class="w-full h-10 px-3 text-sm bg-gray-50 border border-gray-200 rounded-md focus:bg-white focus:border-blue-500 outline-none">
+            </div>
+
+            <div>
+                <label for="standard" class="block text-xs font-medium text-gray-600 mb-1.5">
+                    Class
+                </label>
+                <select id="standard" required
+                    class="w-full h-10 px-3 text-sm bg-gray-50 border border-gray-200 rounded-md focus:bg-white focus:border-blue-500 outline-none">
+                    <option value="">Select Class</option>
+                    <option value="1">Class 1</option>
+                    <option value="2">Class 2</option>
+                    <option value="3">Class 3</option>
+                    <option value="4">Class 4</option>
+                    <option value="5">Class 5</option>
+                    <option value="6">Class 6</option>
+                    <option value="7">Class 7</option>
+                    <option value="8">Class 8</option>
+                    <option value="9">Class 9</option>
+                    <option value="10">Class 10</option>
+                    <option value="11">Class 11</option>
+                    <option value="12">Class 12</option>
+                </select>
+            </div>
+
+            <button type="submit" id="submit"
+                class="col-span-2 h-10 bg-blue-600 text-white text-sm font-medium rounded-md hover:bg-blue-700 transition">
+                Add Student
+            </button>
+
+        </form>
+
+
+        <div class="border-t border-gray-100 pt-5">
+
+            <h2 class="text-sm font-semibold text-gray-700 mb-3">
+                Student Records
+            </h2>
+
+            <div class="overflow-x-auto rounded-md border border-gray-100">
+
+                <table class="w-full min-w-150 text-xs text-left">
+
+                    <thead class="bg-gray-50 text-gray-500">
+                        <tr>
+                            <th class="p-3 font-semibold">Full Name</th>
+                            <th class="p-3 font-semibold">Roll Number</th>
+                            <th class="p-3 font-semibold">Email</th>
+                            <th class="p-3 font-semibold">Class</th>
+                            <th class="p-3 font-semibold">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentList"></tbody>
+
+                </table>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
